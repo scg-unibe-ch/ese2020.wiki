@@ -3,7 +3,7 @@
 The project will be built as a REST API serving JSON data, and an independent frontend that consumes and displays JSON data. For the frontend of the application, we will be using [Angular](https://angular.io/) version 10. For the REST API backend, we will be using [Express](https://expressjs.com/). A project scaffolding for the project and how to use it can be found [TODO]().
 
 # Useful tutorials
-**_Will be eventually moved to the reading list for specific exercises _**
+_**Will be eventually moved to the reading list for specific exercises**_
 
 ## Angular
 
