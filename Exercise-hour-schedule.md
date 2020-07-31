@@ -1,7 +1,8 @@
 
 ### NOTE
 Teams must push the relevant deliverables for each exercise in designated folders in the repository. Deliverables will be checked by the assistants and will be considered for grading.
-The list of resources can be found [here](https://github.com/scg-unibe-ch/ese2020/wiki/Reading-list)
+The list of resources helpful for corresponding exercises can be found [here](https://github.com/scg-unibe-ch/ese2020/wiki/Reading-list). 
+_We encourage students to spend time watching suggested tutorials and reading articles as it is impossible to cover everything during exercise hours. Besides, it prepares students to learn new technologies on their own._
 
 | Week |     Date    | Lecture                                               | Exercise hour <br>activity                                                                                                                                                                                                                                                           | Deliverables                                                                                                                                                                                  | Project state |
 |:----:|:-----------:|-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------:|
