@@ -7,5 +7,5 @@ At the end of the milestone 2, teams should be done with implementing the _add, 
 ### Milestone 3
 At the end of the milestone 3, teams should be done with implementing the _search, buy, rent goods/services_ feature. They should have a good understanding of drawing class diagrams, different types of relationships between classes, and cost estimations models.
 
-### Milestone 4
-At the end of the milestone 4, teams should be done with implementing all previous features and should be able to add a surprise feature of their choice. Additionally, they should implement a rating system to rate other users from whom they bought a product or a service. They should have a good understanding of drawing use-case and activity diagrams.
+### Post Milestone 3
+Before the first presentation day, all teams should be done with implementing all previous features and should be able to add a surprise feature of their choice. They should have a good understanding of all previously learned concepts.
