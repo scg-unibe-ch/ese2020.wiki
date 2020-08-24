@@ -14,3 +14,14 @@
 |  12  | 02-Dec-2020 | User Interface Design                                 |                                   |                                                                                                                                                                                                                      |
 |  13  | 09-Dec-2020 | Software Quality                                      |                                   |                                                                                                                                                                                                                      |
 |  14  | 16-Dec-2020 | Software Architecture in practice <br>(Erwann Wernli) |                                   |                                                                                                                                                                                                                      |
+
+
+## Other resources
+
+### Git
+These tutorials can help you understand Git [branching](https://nvie.com/posts/a-successful-git-branching-model/), workflows [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) & [Comparing Workflows
+](https://www.atlassian.com/git/tutorials/comparing-workflows) 
+
+### CORS
+
+[Understanding CORS](https://medium.com/@baphemot/understanding-cors-18ad6b478e2b)
