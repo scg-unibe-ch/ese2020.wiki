@@ -6,8 +6,8 @@ Important resources to get started with the project can be found in the provided
  
 We have compiled a [Reading list](https://github.com/scg-unibe-ch/ese2020/wiki/Reading-list) for students to get familiar with certain topics. As searching on the internet can be exhausting in the beginning, this reading list with ease that process. However, it is still important to be able to search for appropriate material online, as a part of the individual learning process.
 
-Finally, [Exercise hour schedule](https://github.com/scg-unibe-ch/ese2020/wiki/Exercise-hour-schedule) specify which deliverables are expected for each exercise hour.
+[Deliverables](https://github.com/scg-unibe-ch/ese2020/wiki/Deliverables) specify which deliverables are expected for each exercise hour.
 
-[Deliverables](https://github.com/scg-unibe-ch/ese2020/wiki/Deliverables)
+Finally, [Exercise hour schedule](https://github.com/scg-unibe-ch/ese2020/wiki/Exercise-hour-schedule) outlines exercise hour activities.
 
 The project scaffolding can be found in [Getting started](https://github.com/scg-unibe-ch/ese2020/wiki/Getting-started).
