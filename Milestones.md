@@ -1,3 +1,5 @@
+Requirements for each milestone can be found in [Requirements description](https://github.com/scg-unibe-ch/ese2020/wiki/Requirements-description)
+
 ### Milestone 1
 At the end of the milestone 1, teams should be done with implementing the authentication feature. They should have a good understanding of how to write user stories, class and use-case diagrams, and how to prepare CRC cards.
 
