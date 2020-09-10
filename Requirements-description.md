@@ -20,4 +20,4 @@ Related resources can be found in [the reading list](https://github.com/scg-unib
 
 ### Feature 4: Rating and surprise feature by students
 Teams should implement a feature that they find interesting.
-Additionally, a feature to rate a product/service or a user can be developed.
+Alternatively, a feature to rate a product/service or a user can be developed.
