@@ -15,11 +15,11 @@
 | 13   | Software Quality                                      |                                   |                                                                                                                                                                                                                                                                            |   |
 | 14   | Software Architecture in practice <br>(Erwann Wernli) |                                   |                                                                                                                                                                                                                                                                            |   |
 
-Additional book recommendations:
+<b>Additional book recommendations:</b>
 - Clean Code - Robert C. Martin
 - Clean Architecture - Robert C. Martin
 
-Tools to work on UI/UX of your application:
+<b>Tools to work on UI/UX of your application:</b>
 - Define color scheme: https://coolors.co/
 - Create prototypes: https://proto.io/
 - Information about best practices regarding UX: https://www.nngroup.com/
