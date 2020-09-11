@@ -14,3 +14,7 @@
 | 12   | User Interface Design                                 |                                   |                                                                                                                                                                                                                                                                            |   |
 | 13   | Software Quality                                      |                                   |                                                                                                                                                                                                                                                                            |   |
 | 14   | Software Architecture in practice <br>(Erwann Wernli) |                                   |                                                                                                                                                                                                                                                                            |   |
+
+Additional book recommendations:
+- Clean Code - Robert C. Martin
+- Clean Architecture - Robert C. Martin
