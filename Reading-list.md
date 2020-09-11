@@ -18,3 +18,8 @@
 Additional book recommendations:
 - Clean Code - Robert C. Martin
 - Clean Architecture - Robert C. Martin
+
+Tools to work on UI/UX of your application:
+- Define color scheme: https://coolors.co/
+- Create prototypes: https://proto.io/
+- Information about best practices regarding UX: https://www.nngroup.com/
