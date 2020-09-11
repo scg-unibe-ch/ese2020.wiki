@@ -21,5 +21,6 @@
 
 <b>Tools to work on UI/UX of your application:</b>
 - Define color scheme: https://coolors.co/
-- Create prototypes: https://proto.io/
+- Create simple prototypes: https://proto.io/
+- Create advanced prototypes: https://www.adobe.com/ch_de/products/xd.html (not free of charge)
 - Information about best practices regarding UX: https://www.nngroup.com/
