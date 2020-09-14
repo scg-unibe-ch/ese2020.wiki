@@ -15,12 +15,17 @@
 | 13   | Software Quality                                      |                                   |                                                                                                                                                                                                                                                                            |   |
 | 14   | Software Architecture in practice <br>(Erwann Wernli) |                                   |                                                                                                                                                                                                                                                                            |   |
 
-<b>Additional book recommendations:</b>
-- [Clean Code](https://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) - Robert C. Martin
-- [Clean Architecture](https://www.amazon.de/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164/ref=pd_lpo_14_img_2/259-1914786-1009262?_encoding=UTF8&pd_rd_i=0134494164&pd_rd_r=1e4b94a4-afd2-4bed-9f8b-3488551b5ece&pd_rd_w=8Te4P&pd_rd_wg=OeM5q&pf_rd_p=d5c9797d-0238-4119-b220-af4cc3420918&pf_rd_r=MQ49P6TM50DD7690ES96&psc=1&refRID=MQ49P6TM50DD7690ES96) - Robert C. Martin
+<b>Milestone-specific Tutorials:</b>
+Milestone 1:
+Milestone 2:
+Milestone 3: 
 
 <b>Tools to work on UI/UX of your application:</b>
 - Define color scheme: [Coolors](https://coolors.co/)
 - Create simple prototypes: [Proto.io](https://proto.io/)
 - Create advanced prototypes: [Adobe Xd](https://www.adobe.com/ch_de/products/xd.html) (not free of charge)
 - Information about best practices regarding UX: [Nielsen Norman Group](https://www.nngroup.com/)
+
+<b>Additional book recommendations:</b>
+- [Clean Code](https://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) - Robert C. Martin
+- [Clean Architecture](https://www.amazon.de/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164/ref=pd_lpo_14_img_2/259-1914786-1009262?_encoding=UTF8&pd_rd_i=0134494164&pd_rd_r=1e4b94a4-afd2-4bed-9f8b-3488551b5ece&pd_rd_w=8Te4P&pd_rd_wg=OeM5q&pf_rd_p=d5c9797d-0238-4119-b220-af4cc3420918&pf_rd_r=MQ49P6TM50DD7690ES96&psc=1&refRID=MQ49P6TM50DD7690ES96) - Robert C. Martin
