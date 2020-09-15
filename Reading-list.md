@@ -30,4 +30,3 @@ Milestone 3:<br>
 
 ## <b>Additional book recommendations:</b>
 - [Clean Code](https://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) - Robert C. Martin
-- [Clean Architecture](https://www.amazon.de/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164/ref=pd_lpo_14_img_2/259-1914786-1009262?_encoding=UTF8&pd_rd_i=0134494164&pd_rd_r=1e4b94a4-afd2-4bed-9f8b-3488551b5ece&pd_rd_w=8Te4P&pd_rd_wg=OeM5q&pf_rd_p=d5c9797d-0238-4119-b220-af4cc3420918&pf_rd_r=MQ49P6TM50DD7690ES96&psc=1&refRID=MQ49P6TM50DD7690ES96) - Robert C. Martin
