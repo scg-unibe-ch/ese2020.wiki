@@ -20,8 +20,8 @@ This page lists resources (books, websites, videos, etc.) that are useful for th
 ## <b>Milestone-specific Tutorials and Tools:</b>
 ### Milestone 1:<br> 
 [JSON Web Tokens (jwt)](https://jwt.io/)<br> [Password-hashing function (bcrypt)](https://www.npmjs.com/package/bcrypt)<br>
-### Milestone 2:<br>
-### Milestone 3:<br>
+### Milestone 2: TBD<br>
+### Milestone 3: TBD<br>
 
 ## <b>Tools to work on UI/UX of your application:</b>
 - Define color scheme: [Coolors](https://coolors.co/)
