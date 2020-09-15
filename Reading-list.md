@@ -18,7 +18,7 @@ This page lists resources (books, websites, videos, etc.) that are useful for th
 | 14   | Software Architecture in practice <br>(Erwann Wernli) |                                   |                                                                                                                                                                                                                                                                            |   |
 
 ## <b>Milestone-specific Tutorials and Tools:</b>
-### Milestone 1:<br> 
+### Milestone 1: TBD<br> 
 [JSON Web Tokens (jwt)](https://jwt.io/)<br> [Password-hashing function (bcrypt)](https://www.npmjs.com/package/bcrypt)<br>
 ### Milestone 2: TBD<br>
 ### Milestone 3: TBD<br>
