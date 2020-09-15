@@ -19,7 +19,7 @@ This page lists resources (books, websites, videos, etc.) that are useful for th
 
 ## <b>Milestone-specific Tutorials and Tools:</b>
 ### Milestone 1:<br> 
-[jwt](https://jwt.io/) [Bcrypt](https://www.npmjs.com/package/bcrypt)<br>
+[JSON Web Tokens (jwt)](https://jwt.io/)<br> [Password-hashing function (bcrypt)](https://www.npmjs.com/package/bcrypt)<br>
 ### Milestone 2:<br>
 ### Milestone 3:<br>
 
